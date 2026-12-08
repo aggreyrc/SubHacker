@@ -30,9 +30,7 @@ export function DashboardPage() {
 
   
 
-  <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
-  Sponsored: <a href="https://asiafilm.org/4/badc2b02f5bfcf9f00067e4674722b13" target="_blank" rel="sponsored noopener noreferrer">your link text</a>
-</p>
+
 
   // Offer the user's watchlist; fall back to R_100 if it is empty or can't be loaded.
   useEffect(() => {
@@ -66,6 +64,11 @@ export function DashboardPage() {
         </div>
       </div>
       <LiveCandleChart symbol={symbol} granularity={granularity} height={380} />
+
+        <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
+  Sponsored: <a href="https://asiafilm.org/4/badc2b02f5bfcf9f00067e4674722b13" target="_blank" rel="sponsored noopener noreferrer">view offer</a>
+</p>
+      
     </div>
   );
 }
