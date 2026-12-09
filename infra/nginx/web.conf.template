@@ -56,6 +56,13 @@ server {
     proxy_send_timeout 75s;
   }
 
+    # Ad frame: loaded only inside a sandboxed iframe (opaque origin, no cookies, no app access).
+  location = /ads/popunder.html {
+    add_header Content-Security-Policy "default-src 'none'; script-src 'unsafe-inline' https:; img-src https: data:; style-src 'unsafe-inline' https:; frame-src https:; connect-src https:; frame-ancestors 'self'" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    expires -1;
+  }
+
   # The SPA shell: client-side routes fall back to index.html, and it must never be cached stale.
   location / {
     expires -1;

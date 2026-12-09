@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { api } from "../lib/api";
 import { LiveCandleChart } from "../components/LiveCandleChart";
+import { AdFrame } from "../components/AdFrame";
 
 interface PlaceholderProps {
   title: string;
@@ -69,6 +70,7 @@ export function DashboardPage() {
   Sponsored: <a href="https://asiafilm.org/4/badc2b02f5bfcf9f00067e4674722b13" target="_blank" rel="sponsored noopener noreferrer">view offer</a>
 </p>
       
+      <AdFrame src="/ads/popunder.html" />
     </div>
   );
 }
