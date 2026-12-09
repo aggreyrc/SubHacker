@@ -6,3 +6,5 @@ build/
 *.log
 .DS_Store
 packages/db/generated/
+
+infra/prod/*.env
